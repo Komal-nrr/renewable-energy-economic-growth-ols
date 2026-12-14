@@ -2,6 +2,8 @@
 
 An end-to-end, reproducible econometric research platform and interactive Streamlit analytics dashboard examining how renewable energy adoption relates to economic growth, GDP per capita, and $\text{CO}_2$ emissions across **217 economies (2000–2024)** using official World Bank Open Data.
 
+**Live Interactive Dashboard:** [https://renewable-energy-economic-growth-ols.streamlit.app/](https://renewable-energy-economic-growth-ols.streamlit.app/)
+
 ---
 
 ## Research Questions
@@ -131,6 +133,7 @@ pip install -r requirements.txt
    *(If `data/interim/merged_panel.csv` already exists locally, `python run_pipeline.py --skip-fetch` can be run directly.)*
 
 2. **Launch the interactive Streamlit dashboard:**
+   Open the hosted dashboard at [https://renewable-energy-economic-growth-ols.streamlit.app/](https://renewable-energy-economic-growth-ols.streamlit.app/), or run locally:
    ```bash
    streamlit run app/main.py
    ```
