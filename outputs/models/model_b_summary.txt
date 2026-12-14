@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        ln_gdp_pc_const   R-squared:                       0.764
+Model:                            OLS   Adj. R-squared:                  0.763
+Method:                 Least Squares   F-statistic:                     1827.
+Date:                Mon, 14 Dec 2026   Prob (F-statistic):               0.00
+Time:                        13:52:14   Log-Likelihood:                -3179.5
+No. Observations:                3050   AIC:                             6373.
+Df Residuals:                    3043   BIC:                             6415.
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+========================================================================================
+                           coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+Intercept                7.3561      0.126     58.403      0.000       7.109       7.603
+renewable_energy_pct    -0.0173      0.001    -14.315      0.000      -0.020      -0.015
+fossil_fuel_pct         -0.0079      0.001     -7.146      0.000      -0.010      -0.006
+energy_use_pc_kgoe       0.0002   7.77e-06     19.362      0.000       0.000       0.000
+gross_cap_form_pct      -0.0036      0.002     -2.240      0.025      -0.007      -0.000
+urban_pop_pct            0.0315      0.001     39.838      0.000       0.030       0.033
+trade_openness_pct       0.0024      0.000     10.803      0.000       0.002       0.003
+==============================================================================
+Omnibus:                       17.503   Durbin-Watson:                   0.129
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               18.470
+Skew:                           0.153   Prob(JB):                     9.76e-05
+Kurtosis:                       3.227   Cond. No.                     3.66e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 3.66e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

@@ -1,0 +1,218 @@
+iso3,iso2,country_name,region,income_level,economy_group,lending_type
+ABW,AW,Aruba,Latin America & Caribbean ,High income,Developed,Not classified
+AFG,AF,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,Developing,IDA
+AGO,AO,Angola,Sub-Saharan Africa ,Lower middle income,Developing,IBRD
+ALB,AL,Albania,Europe & Central Asia,Upper middle income,Developing,IBRD
+AND,AD,Andorra,Europe & Central Asia,High income,Developed,Not classified
+ARE,AE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,Developed,Not classified
+ARG,AR,Argentina,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+ARM,AM,Armenia,Europe & Central Asia,Upper middle income,Developing,IBRD
+ASM,AS,American Samoa,East Asia & Pacific,High income,Developed,Not classified
+ATG,AG,Antigua and Barbuda,Latin America & Caribbean ,High income,Developed,IBRD
+AUS,AU,Australia,East Asia & Pacific,High income,Developed,Not classified
+AUT,AT,Austria,Europe & Central Asia,High income,Developed,Not classified
+AZE,AZ,Azerbaijan,Europe & Central Asia,Upper middle income,Developing,IBRD
+BDI,BI,Burundi,Sub-Saharan Africa ,Low income,Developing,IDA
+BEL,BE,Belgium,Europe & Central Asia,High income,Developed,Not classified
+BEN,BJ,Benin,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+BFA,BF,Burkina Faso,Sub-Saharan Africa ,Low income,Developing,IDA
+BGD,BD,Bangladesh,South Asia,Lower middle income,Developing,IDA
+BGR,BG,Bulgaria,Europe & Central Asia,High income,Developed,IBRD
+BHR,BH,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,Developed,Not classified
+BHS,BS,"Bahamas, The",Latin America & Caribbean ,High income,Developed,Not classified
+BIH,BA,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,Developing,IBRD
+BLR,BY,Belarus,Europe & Central Asia,Upper middle income,Developing,IBRD
+BLZ,BZ,Belize,Latin America & Caribbean ,Upper middle income,Developing,Blend
+BMU,BM,Bermuda,North America,High income,Developed,Not classified
+BOL,BO,Bolivia,Latin America & Caribbean ,Lower middle income,Developing,IBRD
+BRA,BR,Brazil,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+BRB,BB,Barbados,Latin America & Caribbean ,High income,Developed,IBRD
+BRN,BN,Brunei Darussalam,East Asia & Pacific,High income,Developed,Not classified
+BTN,BT,Bhutan,South Asia,Lower middle income,Developing,IDA
+BWA,BW,Botswana,Sub-Saharan Africa ,Upper middle income,Developing,IBRD
+CAF,CF,Central African Republic,Sub-Saharan Africa ,Low income,Developing,IDA
+CAN,CA,Canada,North America,High income,Developed,Not classified
+CHE,CH,Switzerland,Europe & Central Asia,High income,Developed,Not classified
+CHI,JG,Channel Islands,Europe & Central Asia,High income,Developed,Not classified
+CHL,CL,Chile,Latin America & Caribbean ,High income,Developed,IBRD
+CHN,CN,China,East Asia & Pacific,Upper middle income,Developing,IBRD
+CIV,CI,Cote d'Ivoire,Sub-Saharan Africa ,Lower middle income,Developing,Blend
+CMR,CM,Cameroon,Sub-Saharan Africa ,Lower middle income,Developing,Blend
+COD,CD,"Congo, Dem. Rep.",Sub-Saharan Africa ,Low income,Developing,IDA
+COG,CG,"Congo, Rep.",Sub-Saharan Africa ,Lower middle income,Developing,Blend
+COL,CO,Colombia,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+COM,KM,Comoros,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+CPV,CV,Cabo Verde,Sub-Saharan Africa ,Upper middle income,Developing,Blend
+CRI,CR,Costa Rica,Latin America & Caribbean ,High income,Developed,IBRD
+CUB,CU,Cuba,Latin America & Caribbean ,Upper middle income,Developing,Not classified
+CUW,CW,Curacao,Latin America & Caribbean ,High income,Developed,Not classified
+CYM,KY,Cayman Islands,Latin America & Caribbean ,High income,Developed,Not classified
+CYP,CY,Cyprus,Europe & Central Asia,High income,Developed,Not classified
+CZE,CZ,Czechia,Europe & Central Asia,High income,Developed,Not classified
+DEU,DE,Germany,Europe & Central Asia,High income,Developed,Not classified
+DJI,DJ,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Developing,IDA
+DMA,DM,Dominica,Latin America & Caribbean ,Upper middle income,Developing,Blend
+DNK,DK,Denmark,Europe & Central Asia,High income,Developed,Not classified
+DOM,DO,Dominican Republic,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+DZA,DZ,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Developing,IBRD
+ECU,EC,Ecuador,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Developing,IBRD
+ERI,ER,Eritrea,Sub-Saharan Africa ,Low income,Developing,IDA
+ESP,ES,Spain,Europe & Central Asia,High income,Developed,Not classified
+EST,EE,Estonia,Europe & Central Asia,High income,Developed,Not classified
+ETH,ET,Ethiopia,Sub-Saharan Africa ,Low income,Developing,IDA
+FIN,FI,Finland,Europe & Central Asia,High income,Developed,Not classified
+FJI,FJ,Fiji,East Asia & Pacific,Upper middle income,Developing,Blend
+FRA,FR,France,Europe & Central Asia,High income,Developed,Not classified
+FRO,FO,Faroe Islands,Europe & Central Asia,High income,Developed,Not classified
+FSM,FM,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,Developing,IDA
+GAB,GA,Gabon,Sub-Saharan Africa ,Upper middle income,Developing,IBRD
+GBR,GB,United Kingdom,Europe & Central Asia,High income,Developed,Not classified
+GEO,GE,Georgia,Europe & Central Asia,Upper middle income,Developing,IBRD
+GHA,GH,Ghana,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+GIB,GI,Gibraltar,Europe & Central Asia,High income,Developed,Not classified
+GIN,GN,Guinea,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+GMB,GM,"Gambia, The",Sub-Saharan Africa ,Low income,Developing,IDA
+GNB,GW,Guinea-Bissau,Sub-Saharan Africa ,Low income,Developing,IDA
+GNQ,GQ,Equatorial Guinea,Sub-Saharan Africa ,Upper middle income,Developing,IBRD
+GRC,GR,Greece,Europe & Central Asia,High income,Developed,Not classified
+GRD,GD,Grenada,Latin America & Caribbean ,Upper middle income,Developing,Blend
+GRL,GL,Greenland,Europe & Central Asia,High income,Developed,Not classified
+GTM,GT,Guatemala,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+GUM,GU,Guam,East Asia & Pacific,High income,Developed,Not classified
+GUY,GY,Guyana,Latin America & Caribbean ,High income,Developed,IDA
+HKG,HK,"Hong Kong SAR, China",East Asia & Pacific,High income,Developed,Not classified
+HND,HN,Honduras,Latin America & Caribbean ,Lower middle income,Developing,IDA
+HRV,HR,Croatia,Europe & Central Asia,High income,Developed,IBRD
+HTI,HT,Haiti,Latin America & Caribbean ,Lower middle income,Developing,IDA
+HUN,HU,Hungary,Europe & Central Asia,High income,Developed,Not classified
+IDN,ID,Indonesia,East Asia & Pacific,Upper middle income,Developing,IBRD
+IMN,IM,Isle of Man,Europe & Central Asia,High income,Developed,Not classified
+IND,IN,India,South Asia,Lower middle income,Developing,IBRD
+IRL,IE,Ireland,Europe & Central Asia,High income,Developed,Not classified
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Developing,IBRD
+IRQ,IQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Developing,IBRD
+ISL,IS,Iceland,Europe & Central Asia,High income,Developed,Not classified
+ISR,IL,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,Developed,Not classified
+ITA,IT,Italy,Europe & Central Asia,High income,Developed,Not classified
+JAM,JM,Jamaica,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+JOR,JO,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Developing,IBRD
+JPN,JP,Japan,East Asia & Pacific,High income,Developed,Not classified
+KAZ,KZ,Kazakhstan,Europe & Central Asia,Upper middle income,Developing,IBRD
+KEN,KE,Kenya,Sub-Saharan Africa ,Lower middle income,Developing,Blend
+KGZ,KG,Kyrgyz Republic,Europe & Central Asia,Lower middle income,Developing,IDA
+KHM,KH,Cambodia,East Asia & Pacific,Lower middle income,Developing,IDA
+KIR,KI,Kiribati,East Asia & Pacific,Lower middle income,Developing,IDA
+KNA,KN,St. Kitts and Nevis,Latin America & Caribbean ,High income,Developed,IBRD
+KOR,KR,"Korea, Rep.",East Asia & Pacific,High income,Developed,Not classified
+KWT,KW,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,Developed,Not classified
+LAO,LA,Lao PDR,East Asia & Pacific,Lower middle income,Developing,IDA
+LBN,LB,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Developing,IBRD
+LBR,LR,Liberia,Sub-Saharan Africa ,Low income,Developing,IDA
+LBY,LY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Developing,IBRD
+LCA,LC,St. Lucia,Latin America & Caribbean ,Upper middle income,Developing,Blend
+LIE,LI,Liechtenstein,Europe & Central Asia,High income,Developed,Not classified
+LKA,LK,Sri Lanka,South Asia,Upper middle income,Developing,IDA
+LSO,LS,Lesotho,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+LTU,LT,Lithuania,Europe & Central Asia,High income,Developed,Not classified
+LUX,LU,Luxembourg,Europe & Central Asia,High income,Developed,Not classified
+LVA,LV,Latvia,Europe & Central Asia,High income,Developed,Not classified
+MAC,MO,"Macao SAR, China",East Asia & Pacific,High income,Developed,Not classified
+MAF,MF,St. Martin (French part),Latin America & Caribbean ,High income,Developed,Not classified
+MAR,MA,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Developing,IBRD
+MCO,MC,Monaco,Europe & Central Asia,High income,Developed,Not classified
+MDA,MD,Moldova,Europe & Central Asia,Upper middle income,Developing,IBRD
+MDG,MG,Madagascar,Sub-Saharan Africa ,Low income,Developing,IDA
+MDV,MV,Maldives,South Asia,Upper middle income,Developing,IDA
+MEX,MX,Mexico,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+MHL,MH,Marshall Islands,East Asia & Pacific,Upper middle income,Developing,IDA
+MKD,MK,North Macedonia,Europe & Central Asia,Upper middle income,Developing,IBRD
+MLI,ML,Mali,Sub-Saharan Africa ,Low income,Developing,IDA
+MLT,MT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,Developed,Not classified
+MMR,MM,Myanmar,East Asia & Pacific,Lower middle income,Developing,IDA
+MNE,ME,Montenegro,Europe & Central Asia,Upper middle income,Developing,IBRD
+MNG,MN,Mongolia,East Asia & Pacific,Upper middle income,Developing,IBRD
+MNP,MP,Northern Mariana Islands,East Asia & Pacific,High income,Developed,Not classified
+MOZ,MZ,Mozambique,Sub-Saharan Africa ,Low income,Developing,IDA
+MRT,MR,Mauritania,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+MUS,MU,Mauritius,Sub-Saharan Africa ,Upper middle income,Developing,IBRD
+MWI,MW,Malawi,Sub-Saharan Africa ,Low income,Developing,IDA
+MYS,MY,Malaysia,East Asia & Pacific,Upper middle income,Developing,IBRD
+NAM,NA,Namibia,Sub-Saharan Africa ,Lower middle income,Developing,IBRD
+NCL,NC,New Caledonia,East Asia & Pacific,High income,Developed,Not classified
+NER,NE,Niger,Sub-Saharan Africa ,Low income,Developing,IDA
+NGA,NG,Nigeria,Sub-Saharan Africa ,Lower middle income,Developing,Blend
+NIC,NI,Nicaragua,Latin America & Caribbean ,Lower middle income,Developing,IDA
+NLD,NL,Netherlands,Europe & Central Asia,High income,Developed,Not classified
+NOR,NO,Norway,Europe & Central Asia,High income,Developed,Not classified
+NPL,NP,Nepal,South Asia,Lower middle income,Developing,IDA
+NRU,NR,Naoero,East Asia & Pacific,High income,Developed,IBRD
+NZL,NZ,New Zealand,East Asia & Pacific,High income,Developed,Not classified
+OMN,OM,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,Developed,Not classified
+PAK,PK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Developing,Blend
+PAN,PA,Panama,Latin America & Caribbean ,High income,Developed,IBRD
+PER,PE,Peru,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+PHL,PH,Philippines,East Asia & Pacific,Upper middle income,Developing,IBRD
+PLW,PW,Palau,East Asia & Pacific,High income,Developed,IBRD
+PNG,PG,Papua New Guinea,East Asia & Pacific,Lower middle income,Developing,Blend
+POL,PL,Poland,Europe & Central Asia,High income,Developed,IBRD
+PRI,PR,Puerto Rico (US),Latin America & Caribbean ,High income,Developed,Not classified
+PRK,KP,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,Developing,Not classified
+PRT,PT,Portugal,Europe & Central Asia,High income,Developed,Not classified
+PRY,PY,Paraguay,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+PSE,PS,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Developing,Not classified
+PYF,PF,French Polynesia,East Asia & Pacific,High income,Developed,Not classified
+QAT,QA,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,Developed,Not classified
+ROU,RO,Romania,Europe & Central Asia,High income,Developed,IBRD
+RUS,RU,Russian Federation,Europe & Central Asia,High income,Developed,IBRD
+RWA,RW,Rwanda,Sub-Saharan Africa ,Low income,Developing,IDA
+SAU,SA,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,Developed,Not classified
+SDN,SD,Sudan,Sub-Saharan Africa ,Low income,Developing,IDA
+SEN,SN,Senegal,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+SGP,SG,Singapore,East Asia & Pacific,High income,Developed,Not classified
+SLB,SB,Solomon Islands,East Asia & Pacific,Lower middle income,Developing,IDA
+SLE,SL,Sierra Leone,Sub-Saharan Africa ,Low income,Developing,IDA
+SLV,SV,El Salvador,Latin America & Caribbean ,Upper middle income,Developing,IBRD
+SMR,SM,San Marino,Europe & Central Asia,High income,Developed,Not classified
+SOM,SO,"Somalia, Fed. Rep.",Sub-Saharan Africa ,Low income,Developing,IDA
+SRB,RS,Serbia,Europe & Central Asia,Upper middle income,Developing,IBRD
+SSD,SS,South Sudan,Sub-Saharan Africa ,Low income,Developing,IDA
+STP,ST,Sao Tome and Principe,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+SUR,SR,Suriname,Latin America & Caribbean ,Upper middle income,Developing,Blend
+SVK,SK,Slovak Republic,Europe & Central Asia,High income,Developed,Not classified
+SVN,SI,Slovenia,Europe & Central Asia,High income,Developed,Not classified
+SWE,SE,Sweden,Europe & Central Asia,High income,Developed,Not classified
+SWZ,SZ,Eswatini,Sub-Saharan Africa ,Lower middle income,Developing,Blend
+SXM,SX,Sint Maarten (Dutch part),Latin America & Caribbean ,High income,Developed,Not classified
+SYC,SC,Seychelles,Sub-Saharan Africa ,High income,Developed,IBRD
+SYR,SY,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,Developing,IDA
+TCA,TC,Turks and Caicos Islands,Latin America & Caribbean ,High income,Developed,Not classified
+TCD,TD,Chad,Sub-Saharan Africa ,Low income,Developing,IDA
+TGO,TG,Togo,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+THA,TH,Thailand,East Asia & Pacific,Upper middle income,Developing,IBRD
+TJK,TJ,Tajikistan,Europe & Central Asia,Lower middle income,Developing,IDA
+TKM,TM,Turkmenistan,Europe & Central Asia,Upper middle income,Developing,IBRD
+TLS,TL,Timor-Leste,East Asia & Pacific,Lower middle income,Developing,Blend
+TON,TO,Tonga,East Asia & Pacific,Upper middle income,Developing,IDA
+TTO,TT,Trinidad and Tobago,Latin America & Caribbean ,High income,Developed,IBRD
+TUN,TN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Developing,IBRD
+TUR,TR,Turkiye,Europe & Central Asia,Upper middle income,Developing,IBRD
+TUV,TV,Tuvalu,East Asia & Pacific,Upper middle income,Developing,IDA
+TZA,TZ,Tanzania,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+UGA,UG,Uganda,Sub-Saharan Africa ,Low income,Developing,IDA
+UKR,UA,Ukraine,Europe & Central Asia,Upper middle income,Developing,IBRD
+URY,UY,Uruguay,Latin America & Caribbean ,High income,Developed,IBRD
+USA,US,United States,North America,High income,Developed,Not classified
+UZB,UZ,Uzbekistan,Europe & Central Asia,Lower middle income,Developing,Blend
+VCT,VC,St. Vincent and the Grenadines,Latin America & Caribbean ,Upper middle income,Developing,Blend
+VEN,VE,"Venezuela, RB",Latin America & Caribbean ,Lower middle income,Developing,IBRD
+VGB,VG,British Virgin Islands,Latin America & Caribbean ,High income,Developed,Not classified
+VIR,VI,Virgin Islands (U.S.),Latin America & Caribbean ,High income,Developed,Not classified
+VNM,VN,Viet Nam,East Asia & Pacific,Upper middle income,Developing,IBRD
+VUT,VU,Vanuatu,East Asia & Pacific,Lower middle income,Developing,IDA
+WSM,WS,Samoa,East Asia & Pacific,Upper middle income,Developing,IDA
+XKX,XK,Kosovo,Europe & Central Asia,Upper middle income,Developing,IDA
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,Developing,IDA
+ZAF,ZA,South Africa,Sub-Saharan Africa ,Upper middle income,Developing,IBRD
+ZMB,ZM,Zambia,Sub-Saharan Africa ,Lower middle income,Developing,IDA
+ZWE,ZW,Zimbabwe,Sub-Saharan Africa ,Lower middle income,Developing,Blend

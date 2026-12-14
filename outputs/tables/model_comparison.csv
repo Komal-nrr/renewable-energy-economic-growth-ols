@@ -1,0 +1,11 @@
+model_id,title,estimator,dependent,n_obs,n_countries,r_squared,adj_r_squared,r_squared_within,f_stat,f_pvalue,ren_energy_coef,ren_energy_se,ren_energy_p
+model_a,Model A: Baseline GDP per Capita OLS,OLS (HC3),gdp_pc_const,4530,209,0.1488,0.1486,,1122.063,5.5980222822573605e-220,-262.93273,7.84939,5.5980222822573605e-220
+model_b,Model B: Controlled Log GDP per Capita OLS,OLS (HC3),ln_gdp_pc_const,3050,159,0.7638,0.7633,,1826.731,0.0,-0.01731,0.00121,4.959000649107217e-45
+model_c,Model C: Economic Growth OLS,OLS (HC3),gdp_growth_pct,2911,156,0.0861,0.0842,,36.177,1.818760964549176e-42,0.02094,0.00729,0.004113901811511908
+model_d,Model D: Environmental Log CO2 Emissions OLS,OLS (HC3),ln_co2_pc_tons,3182,169,0.9051,0.905,,6054.333,0.0,-0.01002,0.00157,1.8855662448157544e-10
+model_e_gdp,Model E1: Two-Way Fixed Effects (Log GDP per Capita),"Two-Way FE (Country + Year), Clustered SE",ln_gdp_pc_const,3050,159,0.992,0.9915,0.1281,84.414,1.264240634927161e-97,-0.00715,0.00374,0.05596333710315331
+model_e_co2,Model E2: Two-Way Fixed Effects (Log CO2 per Capita),"Two-Way FE (Country + Year), Clustered SE",ln_co2_pc_tons,3182,169,0.9937,0.9933,0.717,1345.561,0.0,-0.00901,0.00341,0.008295884302771383
+model_b_developed,Model B: Controlled Log GDP per Capita OLS (Developed),OLS (HC3),ln_gdp_pc_const,1167,56,0.3378,0.3343,,112.854,3.542221628983261e-112,-0.00178,0.00176,0.31233688015886085
+model_d_developed,Model D: Environmental Log CO2 Emissions OLS (Developed),OLS (HC3),ln_co2_pc_tons,1174,59,0.8382,0.8375,,647.122,0.0,-0.00826,0.00119,7.32007517469121e-12
+model_b_developing,Model B: Controlled Log GDP per Capita OLS (Developing),OLS (HC3),ln_gdp_pc_const,1883,103,0.7209,0.7201,,802.828,0.0,-0.00847,0.00141,2.0161424102952884e-09
+model_d_developing,Model D: Environmental Log CO2 Emissions OLS (Developing),OLS (HC3),ln_co2_pc_tons,2008,110,0.8853,0.885,,3502.041,0.0,-0.00436,0.0022,0.047338190259767154

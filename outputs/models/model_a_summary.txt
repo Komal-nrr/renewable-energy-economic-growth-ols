@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:           gdp_pc_const   R-squared:                       0.149
+Model:                            OLS   Adj. R-squared:                  0.149
+Method:                 Least Squares   F-statistic:                     1122.
+Date:                Mon, 14 Dec 2026   Prob (F-statistic):          5.60e-220
+Time:                        13:52:13   Log-Likelihood:                -50969.
+No. Observations:                4530   AIC:                         1.019e+05
+Df Residuals:                    4528   BIC:                         1.020e+05
+Df Model:                           1                                         
+Covariance Type:                  HC3                                         
+========================================================================================
+                           coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+Intercept             2.247e+04    452.474     49.667      0.000    2.16e+04    2.34e+04
+renewable_energy_pct  -262.9327      7.849    -33.497      0.000    -278.321    -247.544
+==============================================================================
+Omnibus:                     2280.360   Durbin-Watson:                   0.131
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            14596.930
+Skew:                           2.367   Prob(JB):                         0.00
+Kurtosis:                      10.411   Cond. No.                         60.6
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

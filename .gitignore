@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment, secrets & IDE
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary & log files
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Regenerable intermediate panel dataset (keep folder placeholder)
+data/interim/*
+!data/interim/.gitkeep

@@ -1,0 +1,36 @@
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:        ln_gdp_pc_const   R-squared:                        0.1503
+Estimator:                   PanelOLS   R-squared (Between):              0.0467
+No. Observations:                3050   R-squared (Within):               0.1281
+Date:                Mon, Dec 14 2026   R-squared (Overall):              0.0534
+Time:                        13:52:15   Log-likelihood                    1978.5
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      84.414
+Entities:                         159   P-value                           0.0000
+Avg Obs:                       19.182   Distribution:                  F(6,2863)
+Min Obs:                       1.0000                                           
+Max Obs:                       23.000   F-statistic (robust):             7.5262
+                                        P-value                           0.0000
+Time periods:                      23   Distribution:                  F(6,2863)
+Avg Obs:                       132.61                                           
+Min Obs:                       7.0000                                           
+Max Obs:                       154.00                                           
+                                                                                
+                                  Parameter Estimates                                   
+========================================================================================
+                      Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+----------------------------------------------------------------------------------------
+renewable_energy_pct    -0.0072     0.0037    -1.9121     0.0560     -0.0145      0.0002
+fossil_fuel_pct          0.0019     0.0034     0.5433     0.5870     -0.0049      0.0086
+energy_use_pc_kgoe    6.207e-05  2.416e-05     2.5690     0.0102    1.47e-05      0.0001
+gross_cap_form_pct       0.0030     0.0018     1.6756     0.0939     -0.0005      0.0066
+urban_pop_pct            0.0008     0.0049     0.1734     0.8623     -0.0088      0.0105
+trade_openness_pct       0.0003     0.0005     0.5080     0.6115     -0.0008      0.0013
+========================================================================================
+
+F-test for Poolability: 452.31
+P-value: 0.0000
+Distribution: F(180,2863)
+
+Included effects: Entity, Time
